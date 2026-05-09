@@ -3,6 +3,8 @@
 | Student ID | Name | GitHub Username |
 |------|------|--------------|
 | 20242181 | Zou Yaxian | Xenon-zyx |
+| 20242171 | Wu Yuanjing | Yvette1018 |
+| 20242176 | Zou Yaxian | zishiluguo |
 
 ## Shortcut Examples
 <kbd>Ctrl+F</kbd> Search
@@ -13,6 +15,6 @@
 :+1: Thanks for collaboration!
 
 ## To-do List
-- [x] Create repository
-- [ ] Add member 1
-- [ ] Add member 2
+- [√] Create repository
+- [√] Add member 1
+- [√] Add member 2
