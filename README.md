@@ -4,7 +4,7 @@
 |------|------|--------------|
 | 20242181 | Zou Yaxian | Xenon-zyx |
 | 20242171 | Wu Yuanjing | Yvette1018 |
-
+| 20242176 | Zhang Sheng | zishiluguo |
 ## Shortcut Examples
 <kbd>Ctrl+F</kbd> Search
 <kbd>Ctrl+Shift+F</kbd> Global Search
